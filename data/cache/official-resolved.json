@@ -696,5 +696,57 @@
       "isOfficialChannel": true
     },
     "resolvedAt": "2026-11-16T02:26:01.238Z"
+  },
+  "ateez up": {
+    "official": {
+      "videoId": "mmIwtbNfUVw",
+      "title": "ATEEZ(에이티즈) - ‘UP (R3HAB Ver.)’ Lyric Video",
+      "channelTitle": "ATEEZ",
+      "publishedAt": "2026-11-19T05:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/mmIwtbNfUVw/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mmIwtbNfUVw",
+      "kind": "MV",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-11-23T03:17:19.829Z"
+  },
+  "illit pop": {
+    "official": {
+      "videoId": "M9qv4AexTV4",
+      "title": "ILLIT (아일릿) POP 2026 - Fanmade Unofficial MV..",
+      "channelTitle": "ILLIT lOVER (아일릿)",
+      "publishedAt": "2026-10-11T03:01:52Z",
+      "thumbnail": "https://i.ytimg.com/vi/M9qv4AexTV4/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=M9qv4AexTV4",
+      "kind": "MV",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-11-23T03:17:20.449Z"
+  },
+  "dumb girlset young": {
+    "official": {
+      "videoId": "KJ_jHKzEkSA",
+      "title": "GIRLSET \"young & dumb\" Choreography Practice Video (Moving Ver.)",
+      "channelTitle": "GIRLSET",
+      "publishedAt": "2026-11-18T17:04:40Z",
+      "thumbnail": "https://i.ytimg.com/vi/KJ_jHKzEkSA/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=KJ_jHKzEkSA",
+      "kind": "MV",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-11-23T03:17:22.418Z"
+  },
+  "arrest got illit re under worse": {
+    "official": {
+      "videoId": "42gTn4I2rtE",
+      "title": "ILLIT (아일릿) 'You're Under Arrest' Official MV",
+      "channelTitle": "ILLIT.EYEKONS",
+      "publishedAt": "2026-10-25T17:42:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/42gTn4I2rtE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=42gTn4I2rtE",
+      "kind": "MV",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-11-23T03:17:24.251Z"
   }
 }
