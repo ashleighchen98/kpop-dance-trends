@@ -748,5 +748,18 @@
       "isOfficialChannel": true
     },
     "resolvedAt": "2026-11-23T03:17:24.251Z"
+  },
+  "enhypen want": {
+    "official": {
+      "videoId": "Nbbu1o8mL0Y",
+      "title": "ENHYPEN (엔하이픈) ‘I Want You’ Dance Practice",
+      "channelTitle": "ENHYPEN",
+      "publishedAt": "2026-11-24T09:00:02Z",
+      "thumbnail": "https://i.ytimg.com/vi/Nbbu1o8mL0Y/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Nbbu1o8mL0Y",
+      "kind": "dance practice",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-11-30T03:48:07.556Z"
   }
 }
