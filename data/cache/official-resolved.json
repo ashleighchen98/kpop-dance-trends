@@ -761,5 +761,31 @@
       "isOfficialChannel": true
     },
     "resolvedAt": "2026-11-30T03:48:07.556Z"
+  },
+  "kids stray suiatsu": {
+    "official": {
+      "videoId": "_W2brnBqfKc",
+      "title": "Stray Kids 『SUIATSU』 Dance Practice Video",
+      "channelTitle": "Stray Kids Japan Official YouTube",
+      "publishedAt": "2026-12-04T13:00:08Z",
+      "thumbnail": "https://i.ytimg.com/vi/_W2brnBqfKc/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_W2brnBqfKc",
+      "kind": "dance practice",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-12-07T03:50:49.591Z"
+  },
+  "arirang illit jellyous ver": {
+    "official": {
+      "videoId": "zJmJbDxnht0",
+      "title": "ILLIT - YOU’RE UNDER ARREST (DANCE MIRRORED MINJU VER.) by arirang",
+      "channelTitle": "arirang",
+      "publishedAt": "2026-11-04T14:10:34Z",
+      "thumbnail": "https://i.ytimg.com/vi/zJmJbDxnht0/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=zJmJbDxnht0",
+      "kind": "MV",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-12-07T03:50:51.563Z"
   }
 }
