@@ -787,5 +787,57 @@
       "isOfficialChannel": true
     },
     "resolvedAt": "2026-12-07T03:50:51.563Z"
+  },
+  "arrest illit re under": {
+    "official": {
+      "videoId": "42gTn4I2rtE",
+      "title": "ILLIT (아일릿) 'You're Under Arrest' Official MV",
+      "channelTitle": "ILLIT.EYEKONS",
+      "publishedAt": "2026-10-25T17:42:39Z",
+      "thumbnail": "https://i.ytimg.com/vi/42gTn4I2rtE/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=42gTn4I2rtE",
+      "kind": "MV",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-12-14T10:17:47.918Z"
+  },
+  "kids stray": {
+    "official": {
+      "videoId": "x_EbW6fpeEs",
+      "title": "Stray Kids \"Chk Chk Boom\" Dance Practice Video",
+      "channelTitle": "Stray Kids",
+      "publishedAt": "2024-07-23T11:00:01Z",
+      "thumbnail": "https://i.ytimg.com/vi/x_EbW6fpeEs/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=x_EbW6fpeEs",
+      "kind": "dance practice",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-12-14T10:17:49.538Z"
+  },
+  "beep lngshot": {
+    "official": {
+      "videoId": "mEPzXk9vUb8",
+      "title": "LNGSHOT - ‘Beep Beep’ Dance Practice Video",
+      "channelTitle": "LNGSHOT",
+      "publishedAt": "2026-12-07T17:00:04Z",
+      "thumbnail": "https://i.ytimg.com/vi/mEPzXk9vUb8/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mEPzXk9vUb8",
+      "kind": "dance practice",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-12-14T10:17:51.274Z"
+  },
+  "bmsg cota hal kei keishin keito raiki trainee yu": {
+    "official": {
+      "videoId": "F-ZaJR6rEIU",
+      "title": "BMSG TRAINEE -KEI,RAIKI,KEITO,COTA,HAL,YU,KEISHIN- / K&K (Cover)",
+      "channelTitle": "BMSG TRAINEE Official",
+      "publishedAt": "2026-12-10T10:00:07Z",
+      "thumbnail": "https://i.ytimg.com/vi/F-ZaJR6rEIU/mqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=F-ZaJR6rEIU",
+      "kind": "MV",
+      "isOfficialChannel": true
+    },
+    "resolvedAt": "2026-12-14T10:17:54.841Z"
   }
 }
